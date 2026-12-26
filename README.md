@@ -145,49 +145,6 @@ Cybersecurity Enthusiast
   <img src="https://raw.githubusercontent.com/nishanthsr747/nishanthsr747/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 </p>
 
-<!--
-To enable the contribution snake animation:
-
-1. Create a GitHub Actions workflow:
-   .github/workflows/snake.yml
-
-2. Add the following workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-3. Commit and push the workflow.
-4. Go to Actions and run the workflow.
-5. Enable GitHub Actions permissions if required.
--->
-
 ---
 
 <!-- ===================================================== -->
